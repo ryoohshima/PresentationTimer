@@ -19,8 +19,8 @@
     "doctor": "npx react-doctor@latest"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
-    "turbo": "^2.11.13",
+    "@biomejs/biome": "2.6.10",
+    "turbo": "^2.11.14",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   }
